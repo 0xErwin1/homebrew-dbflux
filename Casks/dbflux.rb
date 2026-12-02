@@ -1,11 +1,11 @@
 cask "dbflux" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.11.1"
-  sha256 arm:          "e5d05859adf2b9cd0483168d3aa67ffd6a097dee1b8441fd6a5179db94e7db14",
-         intel:        "ae7875a55d0ce1f4aa3adf8c2052bee6ce4cd81d68dbcd2d85224d4ff8cf4a7e",
-         arm64_linux:  "6d6d6ff6d33fd4e7285796a5b0ac6a9fa91a7a595cf7a1ed029dffaa3530267f",
-         x86_64_linux: "ddf6bd82693c9971e64ce9bb89c8db71480f89f65d264ebfb24711e39cca5aef"
+  version "0.12.0"
+  sha256 arm:          "10882aecb47bb18ade2f9dec8505a0f4d224f407207b31940cd60eb4a7eb7c95",
+         intel:        "794d1593381fe704aa24d90fcb30e1957176f0de0efdeb9f1b99d32bd4bee51d",
+         arm64_linux:  "f46c5bee9765ac32f3d8e35f82afae83483c91ce058c12df020fadbe701414c2",
+         x86_64_linux: "38552065b94e226bef76a2ea889625ad44daf943de620a8c06df79d5caa5cac2"
 
   on_macos do
     url "https://github.com/0xErwin1/dbflux/releases/download/v#{version}/dbflux-macos-#{arch}.dmg"
